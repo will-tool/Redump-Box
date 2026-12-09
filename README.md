@@ -2,7 +2,7 @@
   <img src="readme-assets/icone.png" alt="Ícone do Redump Box" width="112">
 </p>
 
-# Redump Box 1.0.0
+# Redump Box v1.0.0
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+">
