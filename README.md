@@ -2,7 +2,7 @@
   <img src="readme-assets/icone.png" alt="Ícone do Redump Box" width="112">
 </p>
 
-# Redump Box 3.0
+# Redump Box 1.0.0
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+">
@@ -12,16 +12,16 @@
 <p align="center">
   <table>
     <tr>
-      <td align="center"><img src="readme-assets/tela-1.jpg" alt="Tela inicial do Redump Box 3.0" width="220"></td>
-      <td align="center"><img src="readme-assets/tela-2.jpg" alt="Tela de apps do Redump Box 3.0" width="220"></td>
+      <td align="center"><img src="readme-assets/tela-1.jpg" alt="Tela inicial do Redump Box v1.0.0" width="220"></td>
+      <td align="center"><img src="readme-assets/tela-2.jpg" alt="Tela de apps do Redump Box v1.0.0" width="220"></td>
     </tr>
     <tr>
       <td align="center"><sub><b>Tela inicial</b></sub></td>
       <td align="center"><sub><b>Apps</b></sub></td>
     </tr>
     <tr>
-      <td align="center"><img src="readme-assets/tela-3.jpg" alt="Tela de jogos do Redump Box 3.0" width="220"></td>
-      <td align="center"><img src="readme-assets/tela-4.jpg" alt="Tela de pesquisa do Redump Box 3.0" width="220"></td>
+      <td align="center"><img src="readme-assets/tela-3.jpg" alt="Tela de jogos do Redump Box v1.0.0" width="220"></td>
+      <td align="center"><img src="readme-assets/tela-4.jpg" alt="Tela de pesquisa do Redump Box v1.0.0" width="220"></td>
     </tr>
     <tr>
       <td align="center"><sub><b>Jogos</b></sub></td>
